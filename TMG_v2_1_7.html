@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">   
+<title>The Mechanic’s Garage</title>
+    <link rel="icon" type="image/png" href="data:image/png;base64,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">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<svg id="spr" width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+        <linearGradient id="st" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#f1f4f8"/>
+            <stop offset=".35" stop-color="#aeb8c4"/>
+            <stop offset=".7" stop-color="#707b88"/>
+            <stop offset="1" stop-color="#3e4650"/>
+        </linearGradient>
+        <linearGradient id="sth" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0" stop-color="#363e47"/>
+            <stop offset=".3" stop-color="#e4e9ef"/>
+            <stop offset=".55" stop-color="#9aa5b2"/>
+            <stop offset="1" stop-color="#2f363e"/>
+        </linearGradient>
+        <linearGradient id="stl" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#eef2f6"/>
+            <stop offset=".5" stop-color="#8f9aa7"/>
+            <stop offset="1" stop-color="#454e58"/>
+        </linearGradient>
+        <radialGradient id="str" cx=".35" cy=".3" r=".85">
+            <stop offset="0" stop-color="#f4f7fa"/>
+            <stop offset=".5" stop-color="#93a0ad"/>
+            <stop offset="1" stop-color="#3a424b"/>
+        </radialGradient>
+        <linearGradient id="gdl" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#fff2b0"/>
+            <stop offset=".35" stop-color="#ffd44f"/>
+            <stop offset=".7" stop-color="#d99a00"/>
+            <stop offset="1" stop-color="#7d5200"/>
+        </linearGradient>
+        <radialGradient id="gdr" cx=".35" cy=".3" r=".85">
+            <stop offset="0" stop-color="#fff0a5"/>
+            <stop offset=".5" stop-color="#f0b400"/>
+            <stop offset="1" stop-color="#8a5a00"/>
+        </radialGradient>
+        <linearGradient id="bll" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#d6e6ff"/>
+            <stop offset=".4" stop-color="#6b9bea"/>
+            <stop offset="1" stop-color="#1b3f8c"/>
+        </linearGradient>
+        <radialGradient id="blr" cx=".35" cy=".3" r=".85">
+            <stop offset="0" stop-color="#dbe9ff"/>
+            <stop offset=".5" stop-color="#4f83e0"/>
+            <stop offset="1" stop-color="#17357a"/>
+        </radialGradient>
+        <linearGradient id="ig" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#8b939d"/>
+            <stop offset=".5" stop-color="#4a5159"/>
+            <stop offset="1" stop-color="#22272c"/>
+        </linearGradient>
+        <linearGradient id="al" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#fafcfe"/>
+            <stop offset=".5" stop-color="#bcc5d0"/>
+            <stop offset="1" stop-color="#7f8b99"/>
+        </linearGradient>
+        <linearGradient id="vc" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#5b636d"/>
+            <stop offset=".5" stop-color="#2d3238"/>
+            <stop offset="1" stop-color="#14171a"/>
+        </linearGradient>
+        <linearGradient id="bk" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0" stop-color="#0b0d0f"/>
+            <stop offset=".4" stop-color="#454c54"/>
+            <stop offset="1" stop-color="#0b0d0f"/>
+        </linearGradient>
+        <linearGradient id="bkv" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#454c54"/>
+            <stop offset="1" stop-color="#12161a"/>
+        </linearGradient>
+        <linearGradient id="rd" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#ff7b6e"/>
+            <stop offset=".5" stop-color="#d1281f"/>
+            <stop offset="1" stop-color="#6e0f0b"/>
+        </linearGradient>
+        <linearGradient id="rdh" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0" stop-color="#6e0f0b"/>
+            <stop offset=".3" stop-color="#ff6a5c"/>
+            <stop offset=".6" stop-color="#d1281f"/>
+            <stop offset="1" stop-color="#5a0b08"/>
+        </linearGradient>
+        <linearGradient id="cer" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0" stop-color="#aeb4bb"/>
+            <stop offset=".4" stop-color="#ffffff"/>
+            <stop offset=".7" stop-color="#d3d8de"/>
+            <stop offset="1" stop-color="#868d95"/>
+        </linearGradient>
+        <linearGradient id="fl" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0" stop-color="#0a3a8a"/>
+            <stop offset=".35" stop-color="#3d8bff"/>
+            <stop offset=".7" stop-color="#1a56c4"/>
+            <stop offset="1" stop-color="#082a66"/>
+        </linearGradient>
+        <radialGradient id="hole" cx=".5" cy=".5" r=".6">
+            <stop offset="0" stop-color="#000"/>
+            <stop offset=".7" stop-color="#14181c"/>
+            <stop offset="1" stop-color="#3a424b"/>
+        </radialGradient>
+        <linearGradient id="sh" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#fff" stop-opacity=".5"/>
+            <stop offset=".45" stop-color="#fff" stop-opacity="0"/>
+            <stop offset="1" stop-color="#000" stop-opacity=".4"/>
+        </linearGradient>
+        <linearGradient id="cb" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0" stop-color="#000" stop-opacity=".5"/>
+            <stop offset=".25" stop-color="#fff" stop-opacity=".04"/>
+            <stop offset=".4" stop-color="#fff" stop-opacity=".38"/>
+            <stop offset=".6" stop-color="#fff" stop-opacity=".04"/>
+            <stop offset="1" stop-color="#000" stop-opacity=".55"/>
+        </linearGradient>
+        <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#34506b"/>
+            <stop offset="1" stop-color="#07111c"/>
+        </linearGradient>
+        <linearGradient id="tire" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0" stop-color="#090a0b"/><stop offset=".5" stop-color="#3b4046"/>
+            <stop offset="1" stop-color="#090a0b"/>
+        </linearGradient>
+        <linearGradient id="hl" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#ffffff"/>
+            <stop offset=".6" stop-color="#ffe27a"/>
+            <stop offset="1" stop-color="#a97f14"/>
+        </linearGradient>
+        <radialGradient id="oilg" cx=".4" cy=".6" r=".7">
+            <stop offset="0" stop-color="#9a6a12"/>
+            <stop offset=".6" stop-color="#2a1b05"/>
+            <stop offset="1" stop-color="#0d0802"/>
+        </radialGradient>
+    </defs>
+        <symbol id="piston" viewBox="0 0 64 64">
+            <rect x="15" y="3" width="34" height="30" rx="4" fill="url(#sth)" stroke="#2b3138" stroke-width=".8"/>
+            <path d="M15 9h34M15 14h34M15 19h34" stroke="#1d2328" stroke-width="1.4"/>
+            <path d="M15 10.2h34M15 15.2h34M15 20.2h34" stroke="#fff" stroke-opacity=".5" stroke-width=".7"/>
+            <rect x="17" y="33" width="30" height="9" rx="2" fill="url(#sth)" stroke="#2b3138" stroke-width=".8"/>
+            <circle cx="32" cy="37" r="3.6" fill="url(#hole)" stroke="#cfd6de" stroke-width=".8"/>
+            <path d="M27 42h10l2.5 11h-15z" fill="url(#sth)" stroke="#2b3138" stroke-width=".8"/>
+            <circle cx="32" cy="56" r="7" fill="url(#sth)" stroke="#2b3138" stroke-width=".8"/>
+            <circle cx="32" cy="56" r="3.8" fill="url(#hole)" stroke="#cfd6de" stroke-width=".7"/>
+            <rect x="15" y="3" width="34" height="30" rx="4" fill="url(#sh)"/>
+        </symbol>
+        <symbol id="plug" viewBox="0 0 64 64">
+            <rect x="29" y="2" width="6" height="7" rx="1.5" fill="url(#sth)" stroke="#2b3138" stroke-width=".6"/>
+            <rect x="24" y="9" width="16" height="21" rx="3" fill="url(#cer)" stroke="#8a9199" stroke-width=".6"/>
+            <path d="M24 15h16M24 20h16M24 25h16" stroke="#9aa1a9" stroke-width=".8"/>
+            <path d="M21 30h22v9H21z" fill="url(#sth)" stroke="#2b3138" stroke-width=".7"/>
+            <path d="M27 30v9M32 30v9M37 30v9" stroke="#2b3138" stroke-opacity=".5" stroke-width=".6"/>
+            <rect x="26" y="39" width="12" height="15" fill="url(#sth)" stroke="#2b3138" stroke-width=".6"/>
+            <path d="M26 42h12M26 45h12M26 48h12M26 51h12" stroke="#2b3138" stroke-opacity=".6" stroke-width=".8"/>
+            <path d="M32 54v5h6" stroke="#cfd6de" stroke-width="2" fill="none" stroke-linecap="round"/>
+        </symbol>
+        <symbol id="nut" viewBox="0 0 64 64">
+            <path d="M32 3l25 14.5v29L32 61 7 46.5v-29z" fill="url(#st)" stroke="#47515b" stroke-width="1" stroke-linejoin="round"/>
+            <path d="M32 32V3M32 32l25-14.5M32 32l25 14.5M32 32v29M32 32L7 46.5M32 32L7 17.5" stroke="#2c333a" stroke-opacity=".35" stroke-width=".8"/>
+            <circle cx="32" cy="32" r="19" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="1.2"/>
+            <circle cx="32" cy="32" r="11" fill="url(#hole)" stroke="#d7dde4" stroke-width="1.2"/>
+            <circle cx="32" cy="32" r="8.5" fill="none" stroke="#7d8793" stroke-width="1.5" stroke-dasharray="2 1.2"/>
+            <path d="M32 3l25 14.5v29L32 61 7 46.5v-29z" fill="url(#sh)"/>
+        </symbol>
+        <symbol id="wrench" viewBox="0 0 64 64">
+            <g transform="rotate(-45 32 32)">
+                <rect x="4" y="28" width="52" height="8" rx="4" fill="url(#st)" stroke="#47515b" stroke-width=".8"/>
+                <circle cx="9" cy="32" r="9" fill="url(#st)" stroke="#47515b" stroke-width=".8"/>
+                <path d="M13.5 32l-2.25 3.9h-4.5L4.5 32l2.25-3.9h4.5z" fill="url(#hole)" stroke="#e5eaf0" stroke-width=".7"/>
+                <path d="M44 21h14a4 4 0 014 4v4h-8a3 3 0 000 6h8v4a4 4 0 01-4 4H44a2 2 0 01-2-2V23a2 2 0 012-2z" fill="url(#st)" stroke="#47515b" stroke-width=".8"/>
+                <rect x="4" y="28" width="52" height="3" rx="1.5" fill="#fff" opacity=".4"/>
+            </g>
+        </symbol>
+        <symbol id="can" viewBox="0 0 64 64">
+            <rect x="12" y="26" width="30" height="28" rx="4" fill="url(#rdh)" stroke="#3d0805" stroke-width=".8"/>
+            <rect x="12" y="35" width="30" height="10" fill="url(#cer)"/>
+            <path d="M16 38h14M16 42h9" stroke="#222" stroke-width="1.2"/>
+            <rect x="15" y="21" width="24" height="6" rx="2" fill="url(#sth)" stroke="#2b3138" stroke-width=".6"/>
+            <path d="M38 25L56 11l4 4-18 18z" fill="url(#st)" stroke="#47515b" stroke-width=".8"/>
+            <path d="M16 21c0-11 18-11 18 0" fill="none" stroke="#2b3138" stroke-width="4"/>
+            <path d="M16 21c0-11 18-11 18 0" fill="none" stroke="#aab4c0" stroke-width="2"/>
+            <path d="M58.500 21c3 5 3 8 0 8s-3-3 0-8z" fill="url(#oilg)" stroke="#e9a52a" stroke-width=".4"/>
+            <rect x="12" y="26" width="30" height="28" rx="4" fill="url(#sh)"/>
+        </symbol>
+        <symbol id="battery" viewBox="0 0 64 64">
+            <rect x="5" y="22" width="54" height="34" rx="3" fill="url(#bkv)" stroke="#000" stroke-width=".8"/>
+            <rect x="5" y="22" width="54" height="7" rx="3" fill="#333a41"/>
+            <rect x="12" y="16" width="11" height="6" rx="1" fill="url(#rd)"/>
+            <rect x="41" y="16" width="11" height="6" rx="1" fill="url(#bkv)" stroke="#555" stroke-width=".5"/>
+            <circle cx="17.5" cy="13" r="3.2" fill="url(#st)" stroke="#2b3138" stroke-width=".5"/>
+            <circle cx="46.5" cy="13" r="3.2" fill="url(#st)" stroke="#2b3138" stroke-width=".5"/>
+            <rect x="12" y="33" width="40" height="17" rx="2" fill="url(#gdl)" stroke="#7a4e00" stroke-width=".5"/>
+            <path d="M16 39h18M16 44h12M44 37v8M40 41h8" stroke="#4a3200" stroke-width="1.6"/>
+            <rect x="5" y="22" width="54" height="34" rx="3" fill="url(#sh)" opacity=".7"/>
+        </symbol>
+        <symbol id="engine" viewBox="0 0 200 150"><path d="M46 112h108l-8 26q-2 6-8 6H62q-6 0-8-6z" fill="url(#ig)" stroke="#12161a"/><path d="M62 122h76M66 130h68" stroke="#fff" stroke-opacity=".14" stroke-width="1.6"/><circle cx="100" cy="140" r="3.5" fill="url(#st)" stroke="#12161a" stroke-width=".6"/><g fill="none" stroke-linecap="round"><path d="M162 50h6q12 0 12 14v38q0 10-10 10h-8" stroke="#251f1a" stroke-width="10"/><path d="M162 50h6q12 0 12 14v38q0 10-10 10h-8" stroke="#6b5a4c" stroke-width="7"/><path d="M178 66v34" stroke="#c2ab94" stroke-opacity=".6" stroke-width="1.5"/><path d="M162 58h8q8 0 8 8" stroke="#251f1a" stroke-width="8"/><path d="M162 58h8q8 0 8 8" stroke="#6b5a4c" stroke-width="5"/><path d="M162 66h10" stroke="#251f1a" stroke-width="8"/><path d="M162 66h10" stroke="#6b5a4c" stroke-width="5"/></g><rect x="36" y="62" width="128" height="52" rx="4" fill="url(#st)" stroke="#2f363d" stroke-width="1"/><path d="M58 64v48M82 64v48M106 64v48M130 64v48" stroke="#2f363d" stroke-opacity=".35" stroke-width="1.2"/><path d="M26 70h12v44H30q-4 0-4-4z" fill="url(#ig)" stroke="#12161a" stroke-width=".8"/><rect x="38" y="44" width="124" height="20" rx="3" fill="url(#st)" stroke="#2f363d" stroke-width="1"/><rect x="46" y="24" width="108" height="22" rx="6" fill="url(#vc)" stroke="#0b0d0f" stroke-width="1"/><path d="M60 28v14M76 28v14M92 28v14M108 28v14M124 28v14" stroke="#fff" stroke-opacity=".12" stroke-width="2"/><rect x="52" y="26" width="96" height="3" rx="1.5" fill="#fff" opacity=".18"/><circle cx="142" cy="35" r="5.5" fill="url(#st)" stroke="#2c333a" stroke-width=".8"/><circle cx="142" cy="35" r="3.2" fill="none" stroke="#2c333a" stroke-width=".8"/><g stroke="#000" stroke-width=".6"><rect x="58" y="8" width="11" height="17" rx="2" fill="url(#bk)"/><rect x="80" y="8" width="11" height="17" rx="2" fill="url(#bk)"/><rect x="102" y="8" width="11" height="17" rx="2" fill="url(#bk)"/><rect x="124" y="8" width="11" height="17" rx="2" fill="url(#bk)"/></g><g stroke="#400" stroke-width=".4"><rect x="59.5" y="4" width="8" height="5" rx="1" fill="url(#rd)"/><rect x="81.5" y="4" width="8" height="5" rx="1" fill="url(#rd)"/><rect x="103.5" y="4" width="8" height="5" rx="1" fill="url(#rd)"/><rect x="125.5" y="4" width="8" height="5" rx="1" fill="url(#rd)"/></g><g fill="none" stroke-linecap="round"><path d="M12 36q0 14 28 14" stroke="#3a424b" stroke-width="9"/><path d="M12 36q0 14 28 14" stroke="#b6bfca" stroke-width="6.5"/><path d="M22 38q0 20 18 20" stroke="#3a424b" stroke-width="9"/><path d="M22 38q0 20 18 20" stroke="#b6bfca" stroke-width="6.5"/><path d="M32 40q0 24 8 24" stroke="#3a424b" stroke-width="9"/><path d="M32 40q0 24 8 24" stroke="#b6bfca" stroke-width="6.5"/></g><rect x="4" y="22" width="46" height="16" rx="8" fill="url(#al)" stroke="#3a424b" stroke-width="1"/><rect x="0" y="25" width="8" height="10" rx="2" fill="url(#st)" stroke="#3a424b" stroke-width=".8"/><path d="M13 76L29 99M31 69L50 96" stroke="#0c0e10" stroke-width="3.5" fill="none" stroke-linecap="round"/><circle cx="22" cy="72" r="11" fill="url(#ig)" stroke="#0c0e10"/><circle cx="22" cy="72" r="5" fill="url(#st)" stroke="#2c333a" stroke-width=".6"/><circle cx="40" cy="102" r="14" fill="url(#bk)" stroke="#000"/><circle cx="40" cy="102" r="9" fill="url(#str)" stroke="#2c333a" stroke-width=".8"/><circle cx="40" cy="102" r="3" fill="url(#hole)"/><rect x="118" y="100" width="22" height="32" rx="4" fill="url(#fl)" stroke="#06193f" stroke-width=".8"/><path d="M118 108h22M118 124h22" stroke="#fff" stroke-opacity=".25"/><g fill="#2c333a" stroke="#d9dfe6" stroke-width=".5"><circle cx="44" cy="54" r="2"/><circle cx="70" cy="54" r="2"/><circle cx="96" cy="54" r="2"/><circle cx="122" cy="54" r="2"/><circle cx="156" cy="54" r="2"/></g><rect x="36" y="62" width="128" height="52" rx="4" fill="url(#sh)" opacity=".6"/><rect x="38" y="44" width="124" height="20" rx="3" fill="url(#sh)" opacity=".5"/></symbol>
+        <symbol id="cartop" viewBox="0 0 50 100"><g fill="url(#tire)" stroke="#000" stroke-width=".5"><rect x=".5" y="15" width="7" height="18" rx="2.5"/><rect x="42.5" y="15" width="7" height="18" rx="2.5"/><rect x=".5" y="65" width="7" height="18" rx="2.5"/><rect x="42.5" y="65" width="7" height="18" rx="2.5"/></g><path d="M1 19h6M1 23h6M1 27h6M43 19h6M43 23h6M43 27h6M1 69h6M1 73h6M1 77h6M43 69h6M43 73h6M43 77h6" stroke="#000" stroke-opacity=".5" stroke-width=".6"/><path id="cbody" d="M25 1C36 1 43 6 44.5 18L45.5 42 44.5 80C43.5 93 37 99 25 99S6.5 93 5.5 80L4.5 42 5.5 18C7 6 14 1 25 1z" fill="currentColor"/><path d="M25 1C36 1 43 6 44.5 18L45.5 42 44.5 80C43.5 93 37 99 25 99S6.5 93 5.5 80L4.5 42 5.5 18C7 6 14 1 25 1z" fill="url(#cb)"/><path d="M17 6C17 16 15 22 15 28M33 6C33 16 35 22 35 28" stroke="#000" stroke-opacity=".25" fill="none" stroke-width=".8"/><path d="M13 29Q25 25 37 29L35 44H15z" fill="url(#glass)" stroke="#000" stroke-opacity=".5" stroke-width=".6"/><path d="M15 31L24 29.5 19 44H16z" fill="#fff" opacity=".18"/><rect x="14" y="44" width="22" height="19" rx="3" fill="currentColor"/><rect x="14" y="44" width="22" height="19" rx="3" fill="url(#cb)"/><rect x="18" y="48" width="14" height="10" rx="2" fill="url(#glass)" stroke="#000" stroke-opacity=".4" stroke-width=".4"/><path d="M15 63H35L37 77Q25 80 13 77z" fill="url(#glass)" stroke="#000" stroke-opacity=".5" stroke-width=".6"/><path d="M11 34l-1.500 26 3.500 2 1-18zM39 34l1.500 26-3.500 2-1-18z" fill="#0b1118" opacity=".85"/><ellipse cx="3.5" cy="35" rx="3" ry="2" fill="currentColor" stroke="#000" stroke-opacity=".5" stroke-width=".4"/><ellipse cx="46.5" cy="35" rx="3" ry="2" fill="currentColor" stroke="#000" stroke-opacity=".5" stroke-width=".4"/><path d="M8 12Q10 8 16 8L15 13Q11 13 8 12zM42 12Q40 8 34 8L35 13Q39 13 42 12z" fill="url(#hl)" stroke="#555" stroke-width=".4"/><path d="M20 3h10v3H20z" fill="#111" opacity=".85"/><path d="M8 90Q10 93 16 94L15 90zM42 90Q40 93 34 94L35 90z" fill="url(#rd)" stroke="#400" stroke-width=".3"/><path d="M10 46v14M40 46v14" stroke="#000" stroke-opacity=".3" stroke-width=".5"/><path d="M25 1C36 1 43 6 44.5 18L45.5 42 44.5 80C43.5 93 37 99 25 99S6.5 93 5.5 80L4.5 42 5.5 18C7 6 14 1 25 1z" fill="url(#sh)" opacity=".5"/></symbol>
+        <symbol id="oildrop" viewBox="0 0 20 34"><path d="M10 1C10 1 2.5 14 2.5 22a7.5 7.5 0 0015 0C17.5 14 10 1 10 1z" fill="url(#oilg)" stroke="#e9a52a" stroke-opacity=".5" stroke-width=".6"/><ellipse cx="7" cy="22" rx="1.8" ry="4.5" fill="#fff" opacity=".55"/></symbol>
+        <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
+        <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11l9-8 9 8M5 10v10h5v-6h4v6h5V10"/></symbol>
+        <symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 005.4 5.4l-9.4 9.4a2.1 2.1 0 01-3-3l9.4-9.4a4 4 0 01-2.4-2.4z"/></symbol>
+        <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></symbol>
+        <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></symbol>
+        <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></symbol>
+        <symbol id="i-engine" viewBox="0 0 24 24"><path d="M4 10h3V7h5v3h3l2 2h2v5h-2l-2 2H8l-2-2H4zM2 12v3"/></symbol>
+        <symbol id="i-gear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><circle cx="12" cy="12" r="7"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></symbol>
+        <symbol id="i-brake" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/></symbol>
+        <symbol id="i-bolt" viewBox="0 0 24 24"><rect x="3" y="7" width="16" height="11" rx="2"/><path d="M21 11v3M9 10v5M6.5 12.5h5"/></symbol>
+        <symbol id="i-snow" viewBox="0 0 24 24"><path d="M12 2v20M3.3 7l17.4 10M3.3 17L20.7 7"/></symbol>
+        <symbol id="i-list" viewBox="0 0 24 24"><path d="M8 4h8v3H8zM6 5H5v16h14V5h-1M9 14l2 2 4-4"/></symbol>
+        <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6 7-11a7 7 0 00-14 0c0 5 7 11 7 11z"/><circle cx="12" cy="10" r="2.500"/></symbol>
+        <symbol id="i-ok" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></symbol>
+        <symbol id="i-flash" viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></symbol>
+        <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.500 1.500a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></symbol>
+        <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></symbol>
+        <symbol id="i-fb" viewBox="0 0 24 24"><path d="M14 8h3V4h-3a4 4 0 00-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"/></symbol>
+        <symbol id="i-insta" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.500" cy="6.500" r=".8"/></symbol>
+        <symbol id="i-tiktok" viewBox="0 0 24 24"><path d="M14 3v11.500a3.500 3.500 0 11-3.500-3.500M14 3c.3 2.500 2 4.200 5 4.500"/></symbol>
+        <symbol id="logo" viewBox="0 0 32 32"><circle cx="16" cy="16" r="16" fill="#1f6bff"/><path d="M19.500 8.500a5 5 0 006.500 6.500l-9.800 9.800a2.500 2.500 0 01-3.500-3.500z" fill="#ffc83d"/></symbol>
+</svg>
+
+<img class="bggear b1" data-bg alt="" aria-hidden="true">
+<img class="bggear b2" data-bg alt="" aria-hidden="true">
+
+<nav class="dock" aria-label="Main">
+<a class="brand" href="#top" aria-label="The Mechanic’s Garage, back to top"><span class="lg" role="img" aria-label="The Mechanic’s Garage"><img data-lg alt="" class="lgear"><img data-lt alt="" class="ltxt"></span></a>
+<a class="t on" href="#top" data-s="top"><svg class="i"><use href="#i-home"/></svg><span>Home</span></a>
+<a class="t" href="#services" data-s="services"><svg class="i"><use href="#i-wrench"/></svg><span>Services</span></a>
+<a class="t" href="#about" data-s="about"><svg class="i"><use href="#i-user"/></svg><span>About</span></a>
+<a class="t" href="#reviews" data-s="reviews"><svg class="i"><use href="#i-star"/></svg><span>Reviews</span></a>
+<a class="t" href="#book" data-s="book"><svg class="i"><use href="#i-cal"/></svg><span>Book</span></a>
+<a class="t" href="#contact" data-s="contact"><svg class="i"><use href="#i-chat"/></svg><span>Contact</span></a>
+<a class="hire" href="TMG_CP.html"><svg class="i"><use href="#i-user"/></svg>We’re hiring</a>
+<a class="go" href="https://wa.me/27659131176?text=Hi%20THE%20MECHANIC'S%20GARAGE!%20I%20need%20assistance%20with%20my%20vehicle."><svg class="i"><use href="#i-chat"/></svg>WhatsApp</a>
+</nav>
+<div class="mtop"><a href="#top" aria-label="Back to top"><span class="lg" role="img" aria-label="The Mechanic’s Garage"><img data-lg alt="" class="lgear"><img data-lt alt="" class="ltxt"></span></a><a class="hire" href="TMG_CP.html">We’re hiring</a></div>
+<a class="fab" aria-label="Chat on WhatsApp" href="https://wa.me/27659131176?text=Hi%20THE%20MECHANIC'S%20GARAGE!%20I%20need%20assistance%20with%20my%20vehicle."><svg class="i"><use href="#i-chat"/></svg></a>
+
+<main>
+<section id="top">
+<div class="herologo"><span class="lg" role="img" aria-label="The Mechanic’s Garage"><img data-lg alt="" class="lgear"><img data-lt alt="" class="ltxt"></span></div>
+<div class="wrap">
+<h1 aria-label="Car trouble? Inspection? Car service? We do it all! We come to you or you come to us."><span class="tw" id="tw" aria-hidden="true">Car trouble?</span><span class="sec">We come to you or you come to us.</span></h1>
+<p class="sub">Breakdown, strange noise or a flat battery? Our mobile mechanics fix it where you are, with a full workshop behind us for bigger jobs.</p>
+<div class="cta">
+<a class="btn p" href="https://wa.me/27659131176?text=Hi%20THE%20MECHANIC'S%20GARAGE!%20I%20need%20assistance%20with%20my%20vehicle."><svg class="i"><use href="#i-chat"/></svg>Chat on WhatsApp</a>
+<a class="btn s" href="tel:+27659131176"><svg class="i"><use href="#i-phone"/></svg>Call now</a>
+</div>
+<div class="chips"><span><svg class="i"><use href="#i-star"/></svg>4.9 on Google, 155+ reviews</span><a href="https://www.google.com/maps/place/THE+MECHANICS+GARAGE+WORKSHOP/@-26.1735392,27.9455558,1737a,75y,78.77h,90t/data=!3m7!1e1!3m5!1sStHHVTmKXR1xadcHxZK58Q!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DStHHVTmKXR1xadcHxZK58Q%26yaw%3D78.76756!7i16384!8i8192!4m11!1m2!2m1!1sThe+Mechanics+Garage!3m7!1s0x4340d01d130d3601:0xb13fc7282386d37c!8m2!3d-26.1735052!4d27.9457481!10e5!15sChRUaGUgTWVjaGFuaWNzIEdhcmFnZVoWIhR0aGUgbWVjaGFuaWNzIGdhcmFnZZIBCmNhcl9kZWFsZXKaAURDaTlEUVVsUlFVTnZaRU5vZEhsalJqbHZUMjFXUWxwdFpIUmxTRTE1V2tkd1psTkljSGhoVkU1MlRsWndRMUl6WXhBQuABAPoBBAg9EEU!16s%2Fg%2F11x7slhnpl?entry=ttu&g_ep=EgoyMDI2MTIwNy4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener"><svg class="i"><use href="#i-pin"/></svg>Johannesburg and surrounds: open map</a><a class="hirechip" href="TMG_CP.html">We’re hiring: apply now</a></div>
+</div>
+</section>
+
+<section id="services">
+<div class="wrap">
+<h2>What we fix</h2>
+<p class="sub">All makes and models, petrol and diesel. Hover over a card to see it light up.</p>
+<div class="grid" id="cards"></div>
+<div class="tabs" role="tablist">
+<button role="tab" aria-selected="true" data-t="m"><svg class="i"><use href="#i-pin"/></svg>We come to you</button>
+<button role="tab" aria-selected="false" data-t="w"><svg class="i"><use href="#i-wrench"/></svg>Full workshop</button>
+</div>
+<ul class="list" id="m">
+<li class="gl"><svg class="i"><use href="#i-ok"/></svg>Breakdowns and roadside help</li><li class="gl"><svg class="i"><use href="#i-ok"/></svg>On-site diagnostics and repairs</li><li class="gl"><svg class="i"><use href="#i-ok"/></svg>Servicing and maintenance</li><li class="gl"><svg class="i"><use href="#i-ok"/></svg>Battery, alternator and starter fitting</li><li class="gl"><svg class="i"><use href="#i-ok"/></svg>Tyre changes and flat repairs</li><li class="gl"><svg class="i"><use href="#i-ok"/></svg>Minor and major repairs</li>
+</ul>
+<ul class="list" id="w" hidden>
+<li class="gl"><svg class="i"><use href="#i-ok"/></svg>Engine diagnostics and repairs</li><li class="gl"><svg class="i"><use href="#i-ok"/></svg>Gearbox repairs and servicing</li><li class="gl"><svg class="i"><use href="#i-ok"/></svg>Brakes and suspension</li><li class="gl"><svg class="i"><use href="#i-ok"/></svg>Clutch replacement</li><li class="gl"><svg class="i"><use href="#i-ok"/></svg>Cooling systems</li><li class="gl"><svg class="i"><use href="#i-ok"/></svg>Electrical faults and more</li><li class="gl red"><svg class="i"><use href="#i-ok"/></svg>Car wash</li>
+</ul>
+</div>
+</section>
+
+
+<section id="about">
+<div class="wrap two">
+<div>
+<h2>Mobile convenience, workshop backup</h2>
+<p>We come to you, wherever you are, from quick roadside fixes to major mechanical work. If a job needs specialist equipment, we take your vehicle to our fully equipped workshop and finish it properly.</p>
+<p>Quality parts, honest advice, and no car left stripped down.</p>
+</div>
+<div class="why">
+<div class="gl"><svg class="i"><use href="#i-wrench"/></svg>Qualified, experienced mechanics</div>
+<div class="gl"><svg class="i"><use href="#i-flash"/></svg>Fast, human replies on WhatsApp</div>
+<div class="gl"><svg class="i"><use href="#i-ok"/></svg>Every job finished start to finish</div>
+<div class="gl"><svg class="i"><use href="#i-pin"/></svg>Johannesburg and surrounding areas</div>
+</div>
+</div>
+</section>
+
+<section id="reviews">
+<div class="wrap">
+<h2>Rated 4.9 by 155+ Google customers</h2>
+</div>
+<div class="revw"><div class="rev" id="rv">
+<blockquote class="gl"><div class="st">★★★★★</div><p>“Excellent service! He came to my home within an hour, fixed the issue quickly and was very professional.”</p><cite>Thabo M.</cite></blockquote>
+<blockquote class="gl"><div class="st">★★★★★</div><p>“Best mechanic I’ve dealt with. Honest, affordable and knows his stuff.”</p><cite>Lerato N.</cite></blockquote>
+<blockquote class="gl"><div class="st">★★★★★</div><p>“Quality workmanship and great customer service. Took my car to the workshop and everything was done perfectly.”</p><cite>Jason K.</cite></blockquote>
+<blockquote class="gl"><div class="st">★★★★★</div><p>“Fast, friendly and professional. They fixed my car on the spot.”</p><cite>Sipho D.</cite></blockquote>
+<blockquote class="gl"><div class="st">★★★★★</div><p>“Very reliable and trustworthy. They diagnosed the problem and sorted it out the same day.”</p><cite>Ntombi M.</cite></blockquote>
+<blockquote class="gl"><div class="st">★★★★★</div><p>“Great communication, arrived on time and the work was top notch.”</p><cite>Daniel P.</cite></blockquote>
+</div></div>
+</section>
+
+
+<section id="book">
+<div class="wrap">
+<h2>Book a time</h2>
+<p class="sub">Tell us when to come, what you drive and what is wrong. We’ll confirm your slot on WhatsApp.</p>
+<form class="bf" id="bf" novalidate>
+<label>Service<select id="b-s"><option value="mobile">Come to me (mobile mechanic)</option><option value="workshop">I will bring it to the workshop</option></select></label>
+<label>Your name<input id="b-n" autocomplete="name" required></label>
+<label>Cell number<input id="b-p" type="tel" autocomplete="tel" placeholder="e.g. 065 913 1176" required></label>
+<label>Preferred date<input id="b-d" type="date" required></label>
+<label>Preferred time<select id="b-t"></select></label>
+<label>Car make and model<input id="b-c" placeholder="e.g. VW Polo Vivo" required></label>
+<label>Year<input id="b-y" inputmode="numeric" maxlength="4" placeholder="e.g. 2016"></label>
+<label>Fuel<select id="b-f"><option>Petrol</option><option>Diesel</option><option>Not sure</option></select></label>
+<label class="full" id="b-lw">Where should we come?<input id="b-l" placeholder="Street and suburb"></label>
+<label class="full">What is the problem?<textarea id="b-pr" placeholder="e.g. Engine overheating, grinding noise when braking, will not start" required></textarea></label>
+<div class="full bmsg" id="bmsg"></div>
+<button class="btn p full" type="submit"><svg class="i"><use href="#i-chat"/></svg>Book on WhatsApp</button>
+</form>
+</div>
+</section>
+
+<section id="contact">
+<div class="wrap">
+<div class="call">
+<h2>Ready when you are</h2>
+<p class="sub">Send your car details and the problem on WhatsApp. We’ll reply with a quote and book you in, mobile or workshop.</p>
+<div class="cta">
+<a class="btn" href="https://wa.me/27659131176?text=Hi%20THE%20MECHANIC'S%20GARAGE!%20I%20need%20assistance%20with%20my%20vehicle."><svg class="i"><use href="#i-chat"/></svg>WhatsApp 065 913 1176</a>
+<a class="btn" href="https://wa.me/27769721505?text=Hi%20THE%20MECHANIC'S%20GARAGE!%20I'd%20like%20a%20quote%20for%20my%20vehicle."><svg class="i"><use href="#i-chat"/></svg>WhatsApp 076 972 1505</a>
+</div>
+</div>
+<div class="cgrid" id="cc"></div>
+    <a class="hirebar" href="TMG_CP.html">
+        <span><b>We’re hiring</b>
+            <small>Mechanics, electricians and assistants. Log in and apply online with your CV and documents.</small>
+        </span>
+        <span class="btn p">Apply now</span>
+    </a>
+    <a class="hirebar branch" href="https://www.google.com/maps/search/?api=1&query=3+Nywerheid+Street+Manufacta+Roodepoort" target="_blank" rel="noopener noreferrer">
+        <span><b>Visit our new branch</b>
+            <small>3 Nywerheid Street, Manufacta, Roodepoort</small>
+        </span>
+        <span class="btn p">Get directions</span>
+    </a>
+</div>
+</section>
+</main>
+
+<footer>© 2027 The Mechanic’s Garage · v1.3.19</footer>
+
+<script src="script.js" type="module"></script>
+</body>
+</html>
